@@ -21,3 +21,8 @@ Ubuntu 16.04 / (Probably will work on Debian & Debian Derivatives with very litt
     and in another terminal
     
     `source ai-storage-env/bin/activate; cd AndOre/ai_storage; python ai_server.py;`
+
+OSX
+===
+
+Ask @halstedlarsson
