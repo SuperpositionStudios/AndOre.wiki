@@ -22,6 +22,8 @@ Ubuntu 16.04 / (Probably will work on Debian & Debian Derivatives with very litt
     
     `source ai-storage-env/bin/activate; cd AndOre/ai_storage; python ai_server.py;`
 
+5. Play at the game at http://localhost:7002
+
 OSX
 ===
 
