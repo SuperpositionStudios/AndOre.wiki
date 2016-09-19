@@ -228,4 +228,47 @@ Master Table:
         <td>0</td>
         <td>*</td>
     </tr>
+    <tr>
+        <td>Attack Player/Building to your North</td>
+        <td>k</td>
+        <td>*</td>
+        <td>w</td>
+    </tr>
+    <tr>
+        <td>Attack Player/Building to your West</td>
+        <td>k</td>
+        <td>*</td>
+        <td>a</td>
+    </tr>
+    <tr>
+        <td>Attack Player/Building to your South</td>
+        <td>k</td>
+        <td>*</td>
+        <td>s</td>
+    </tr>
+    <tr>
+        <td>Attack Player/Building to your East</td>
+        <td>k</td>
+        <td>*</td>
+        <td>d</td>
+    </tr>
+    <tr>
+        <td>Increase Corporation Standing</td>
+        <td>+</td>
+        <td>*</td>
+        <td>Direction of Corporation Representative Adjacent to You</td>
+    </tr>
+    <tr>
+        <td>Decrease Corporation Standing</td>
+        <td>-</td>
+        <td>*</td>
+        <td>Direction of Corporation Representative Adjacent to You</td>
+    </tr>
+    <tr>
+        <td>Request/Accept Corporation Merger</td>
+        <td>i</td>
+        <td>*</td>
+        <td>Direction of Corporation Representative Adjacent to You</td>
+    </tr>
+
 </table>
