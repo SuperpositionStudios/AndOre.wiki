@@ -18,6 +18,6 @@ In Loot mode, each modifier key allows you to purchase a different potion from t
 (L1) is used to buy a Health Potion.
 (L2) is used to buy a Health Cap Potion.
 (L3) is used to buy an Attack Boost Potion.
-(L4) is used to buy a Mining Multiplier Potion.
+(L4) is used to buy a Mining Multiplier Potion. (Currently Disabled)
 
 In Use from Inventory mode, each modifier key lets you use the potion in the slot that the modifier key equals.
