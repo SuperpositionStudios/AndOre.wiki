@@ -2,6 +2,8 @@ Controls in And/Ore work on what we call "The Two-Tap System." The Two-Tap Syste
   
 The modifier key is a number and will allow for you to switch between certain actions within a mode, for example, building a different building or using a different potion. The modes that allow for modifier keys are Loot, Build, and Use Item from Inventory. Using a modifier key in a mode that does not require a modifier key, will all have the same result. 
 
+After selecting a mode and a modifier key, you must press W, A, S, or D to activate it. You must press the key relative to the direction you wish to use the action.
+
 In Build mode, each modifier key allows you to build a different building.  
 (B1) is used to build a Fence.  
 (B2) is used to build a Hospital.  
