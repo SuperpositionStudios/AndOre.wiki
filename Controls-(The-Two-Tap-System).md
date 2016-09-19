@@ -62,3 +62,170 @@ In Loot mode, each modifier key allows you to purchase a different potion from t
 * (L4) is used to buy a Mining Multiplier Potion. (Currently Disabled)
 
 In Use from Inventory mode, each modifier key lets you use the potion in the slot that the modifier key equals.
+
+Master Table:
+
+<table>
+    <tr>
+        <th>Action</th>
+        <th>Primary Key</th>
+        <th>Secondary Key</th>
+        <th>Direction</th>
+    </tr>
+    <tr>
+        <td>Move North</td>
+        <td>m</td>
+        <td>*</td>
+        <td>w</td>
+    </tr>
+    <tr>
+        <td>Move West</td>
+        <td>m</td>
+        <td>*</td>
+        <td>a</td>
+    </tr>
+    <tr>
+        <td>Move South</td>
+        <td>m</td>
+        <td>*</td>
+        <td>s</td>
+    </tr>
+    <tr>
+        <td>Move East</td>
+        <td>m</td>
+        <td>*</td>
+        <td>d</td>
+    </tr>
+    <tr>
+        <td>Build Fence</td>
+        <td>b</td>
+        <td>1</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Build Hospital</td>
+        <td>b</td>
+        <td>2</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Build Ore Generator</td>
+        <td>b</td>
+        <td>3</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Build Pharmacy</td>
+        <td>b</td>
+        <td>4</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Build Door</td>
+        <td>b</td>
+        <td>5</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Build Corp Respawn Point</td>
+        <td>b</td>
+        <td>6</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Build Turret</td>
+        <td>b</td>
+        <td>7</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Build Spiketrap</td>
+        <td>b</td>
+        <td>8</td>
+        <td>Desired Location Related to You</td>
+    </tr>
+    <tr>
+        <td>Buy Health Potion from Pharmacy</td>
+        <td>l</td>
+        <td>1</td>
+        <td>Direction of Pharmacy Adjacent to You</td>
+    </tr>
+    <tr>
+        <td>Buy Health Cap Increase Potion from Pharmacy</td>
+        <td>l</td>
+        <td>2</td>
+        <td>Direction of Pharmacy Adjacent to You</td>
+    </tr>
+    <tr>
+        <td>Buy Attack Boost Potion from Pharmacy</td>
+        <td>l</td>
+        <td>3</td>
+        <td>Direction of Pharmacy Adjacent to You</td>
+    </tr>
+    <tr>
+        <td>Buy Miner Multiplier Potion (Currently Disabled) from Pharmacy</td>
+        <td>l</td>
+        <td>4</td>
+        <td>Direction of Pharmacy Adjacent to You</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 1</td>
+        <td>u</td>
+        <td>1</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 2</td>
+        <td>u</td>
+        <td>2</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 3</td>
+        <td>u</td>
+        <td>3</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 4</td>
+        <td>u</td>
+        <td>4</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 5</td>
+        <td>u</td>
+        <td>5</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 6</td>
+        <td>u</td>
+        <td>6</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 7</td>
+        <td>u</td>
+        <td>7</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 8</td>
+        <td>u</td>
+        <td>8</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 9</td>
+        <td>u</td>
+        <td>9</td>
+        <td>*</td>
+    </tr>
+    <tr>
+        <td>Use Inventory Item in Slot 10</td>
+        <td>u</td>
+        <td>0</td>
+        <td>*</td>
+    </tr>
+</table>
