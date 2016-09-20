@@ -32,7 +32,7 @@ Ask @halstedlarsson
 Windows XP/Vista/7/8/8.1/10
 ===========================
 
-1. Install Ubuntu
+1. Install Ubuntu 16.04 (Xenual Xerus)
     - Go to http://www.ubuntu.com/download, download Ubuntu, setup a live cd using Rufus, and install Ubuntu with the live cd
     - Alternatively you can follow https://builtvisible.com/the-ubuntu-installation-guide/
 2. Follow the setup instructions for Ubuntu seen above.
