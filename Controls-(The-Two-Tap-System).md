@@ -100,49 +100,49 @@ Master Table:
         <td>Build Fence</td>
         <td>b</td>
         <td>1</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Build Hospital</td>
         <td>b</td>
         <td>2</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Build Ore Generator</td>
         <td>b</td>
         <td>3</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Build Pharmacy</td>
         <td>b</td>
         <td>4</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Build Door</td>
         <td>b</td>
         <td>5</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Build Corp Respawn Point</td>
         <td>b</td>
         <td>6</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Build Turret</td>
         <td>b</td>
         <td>7</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Build Spiketrap</td>
         <td>b</td>
         <td>8</td>
-        <td>Desired Location Related to You</td>
+        <td>Desired Location Relative to You</td>
     </tr>
     <tr>
         <td>Buy Health Potion from Pharmacy</td>
