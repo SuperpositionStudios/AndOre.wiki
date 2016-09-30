@@ -1,0 +1,6 @@
+Turret: Attacks neutral(N) and enemy(E) players 
+icon : T
+Health:80
+Construction Cost:500
+Attack Power:5
+B7 to build 
