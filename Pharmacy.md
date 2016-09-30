@@ -1,0 +1,4 @@
+Pharmacy: Allows purchase of potions  
+Icon: ⚕
+Health:180
+Construction Price:1000
