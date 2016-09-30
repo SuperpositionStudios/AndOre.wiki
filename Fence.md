@@ -2,7 +2,7 @@
 Fence: Only blocks players from passing
 Icon: #
 Health: 60
-Construction cost: 30
+Construction cost: 30 ore 
 
 
 strategy: 
