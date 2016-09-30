@@ -4,4 +4,4 @@ Health:225
 Ore Per Tick:3
 Construction Cost:100
 Health Loss Per Tick:1
-B3 to biuld 
+B3 to build 
