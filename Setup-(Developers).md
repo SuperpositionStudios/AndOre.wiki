@@ -10,7 +10,7 @@ Ubuntu 16.04 / (Probably will work on Debian & Debian Derivatives with very litt
     
     `source client-env/bin/activate; cd AndOre/client; pip install -r requirements.txt; cd ../..;`
     `source server-env/bin/activate; cd AndOre/server; pip install -r requirements.txt; cd ../..;`
-    `source ai-storage-env/bin/activate; d AndOre/ai_storage; pip install -r requirements.txt; cd ../..;`
+    `source ai-storage-env/bin/activate; cd AndOre/ai_storage; pip install -r requirements.txt; cd ../..;`
 4. Run the servers
     `source server-env/bin/activate; cd AndOre/server; python server.py;`
     
