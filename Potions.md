@@ -3,7 +3,7 @@ Potions are consumable items that can be purchased from [Pharmacies](https://git
 
 ## The Many Concoctions:
 
-### Health Potion [Icon Here]
+### Health Potion [♥]
     - Costs 50 ore
     - Heals 15 hp
     - Can be bought with the `1` secondary modifier
@@ -12,6 +12,9 @@ Potions are consumable items that can be purchased from [Pharmacies](https://git
     - Costs 500 ore
     - Increases the player's max health by 10
     - Can be bought with the `2` secondary modifier
+
+### Mining Multiplier [⚒]
+
 
 ---------------
 
