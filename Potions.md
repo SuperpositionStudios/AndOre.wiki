@@ -14,7 +14,7 @@ Potions are consumable items that can be purchased from [Pharmacies](https://git
     - Can be bought with the `2` secondary modifier
 
 ### Mining Multiplier [⚒]
-
+    -
 
 ---------------
 
