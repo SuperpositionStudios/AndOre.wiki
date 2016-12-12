@@ -1,8 +1,7 @@
-# POTIONS
 
 Potions are consumable items that can be purchased from [Pharmacies](https://github.com/AI-Productions/AndOre/wiki/Corporation-Owned-Buildings). Potions, once purchased, are placed in your Corporation's inventory, meaning that any member of the corporation can contribute and use these items.
 
-## THE MANY CONCOCTIONS:
+## The Many Concoctions:
 
 ### Health Potion
     - Costs 50 ore
