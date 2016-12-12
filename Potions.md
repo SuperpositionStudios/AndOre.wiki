@@ -13,6 +13,6 @@ Potions are consumable items that can be purchased from [Pharmacies](https://git
     - Increases the player's max health by 10
     - Can be bought with the `2` secondary modifier
 
-######
+####
 
 Page compiled from information in the Exodus release.
