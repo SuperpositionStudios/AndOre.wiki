@@ -4,17 +4,15 @@ Potions are consumable items that can be purchased from [Pharmacies](https://git
 
 ## THE MANY CONCOCTIONS:
 
-###Health Potion
+### Health Potion
     - Costs 50 ore
     - Heals 15 hp
     - Can be bought with the `1` secondary modifier
-###Health Cap Potion
+### Health Cap Potion
     - Costs 500 ore
     - Increases the player's max health by 10
     - Can be bought with the `2` secondary modifier
 
 ~~~
 
-
-
-Page compiled from information in the *Exodus* release
+Page compiled from information in the Exodus release.
